@@ -26,14 +26,17 @@ This course provides an introduction to the field of Computer Graphics with a fo
 * Intro. to animation
 
 # Recitations (tentative)
-* Recitation 1- Set up of development environment, Vector operations (C++ classes, objects) 
-* Recitation 2- Ray tracing basics 
-* Recitation 3- Rasterization of line & triangle (Bressenham's Algorithm)
-* Recitation 4- Shader Programming 
-* Recitation 5- OpenGL Texturing & 2D Transformations 
-* Recitation 6- Grid vertices Displacements in shader 
-* Recitation 7- Perlin noise and per pixel normal
-* Recitation 8- Mesh data structures 
+* Rec 1: Setting up the development environment
+* Rec 2: Vector operations (C++ classes, objects)
+* Rec 3: Blinn–Phong shading
+* Rec 4: Antialiasing using jittering supersampling
+* Rec 5: Texture mapping
+* Rec 6: Rasterization of line & triangle
+* Rec 7: Shader programming & textures
+* Rec 8: Perlin noise generation
+* Rec 9: Terrain and water
+* Rec 10: Skybox and texture blending
+* Rec 11: CPU Gaussian splat renderer
 
 # Textbooks/References
 * Required:Fundamentals of Computer Graphics, 3rd/4th Edition
