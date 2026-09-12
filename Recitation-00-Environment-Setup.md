@@ -18,7 +18,7 @@ CMake is a cross-platform tool that generates build files from a script called `
 
 ### If you are on a lab machine
 
-Everything is already there. CMake is installed on the lab machines, and Visual Studio and Git are installed or available through **AppsAnywhere**. You have nothing to buy and nothing to configure.
+Everything is already there. CMake is installed on the lab machines, and Visual Studio and Git are installed or available through **AppsAnywhere**. You have nothing to configure.
 
 If a program is not in the Start menu, go to [appsanywhere.smu.ca](https://appsanywhere.smu.ca), sign in with your SMU account, find it in the catalog and click **Launch**. The first launch of Visual Studio streams a lot of data and can take several minutes. It has not frozen, so let it finish.
 
