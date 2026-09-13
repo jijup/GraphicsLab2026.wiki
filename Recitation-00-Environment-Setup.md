@@ -54,7 +54,7 @@ Right-click and choose `Git Bash Here`, then run:
 git clone https://github.com/jijup/GraphicsLab2026
 ```
 
-![Cloning the GraphicsLab2026 repository with Git Bash](https://raw.githubusercontent.com/jijup/GraphicsLab2026/main/common/pics/git.png)
+![Cloning the GraphicsLab2026 repository with Git Bash](https://raw.githubusercontent.com/jijup/GraphicsLab2026/main/common/pics/git.png?v=2)
 *Figure 1: Cloning the repository.*
 
 If cloning fails for any reason, download the repository as a ZIP from the GitHub page and extract it into that folder instead. Make sure you actually extract it rather than browsing inside the ZIP viewer, or the build will fail with missing-file errors.
