@@ -66,7 +66,7 @@ If cloning fails for any reason, download the repository as a ZIP from the GitHu
 ```
 GraphicsLab2026/
 ├── CMakeLists.txt      <- top-level build script (you edit this today)
-├── external/           <- Eigen, GLFW, GLEW, OpenCV (already provided)
+├── external/           <- Eigen, GLFW, GLEW, OpenCV (will be uploaded later)
 ├── common/             <- shared helper code and images
 └── hello/
     ├── CMakeLists.txt  <- build script for this exercise
