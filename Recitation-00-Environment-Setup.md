@@ -18,7 +18,7 @@ CMake is a cross-platform tool that generates build files from a script called `
 
 ### If you are on a lab machine
 
-Everything is already there. CMake is installed on the lab machines, and Visual Studio and Git are installed or available through **AppsAnywhere**. You have nothing to buy and nothing to configure.
+Everything is already there. CMake is installed on the lab machines, and Visual Studio and Git are installed or available through **AppsAnywhere**. You have nothing to configure.
 
 If a program is not in the Start menu, go to [appsanywhere.smu.ca](https://appsanywhere.smu.ca), sign in with your SMU account, find it in the catalog and click **Launch**. The first launch of Visual Studio streams a lot of data and can take several minutes. It has not frozen, so let it finish.
 
@@ -54,7 +54,7 @@ Right-click and choose `Git Bash Here`, then run:
 git clone https://github.com/jijup/GraphicsLab2026
 ```
 
-![Cloning the GraphicsLab2026 repository with Git Bash](https://raw.githubusercontent.com/jijup/GraphicsLab2026/main/common/pics/git.png)
+![Cloning the GraphicsLab2026 repository with Git Bash](https://raw.githubusercontent.com/jijup/GraphicsLab2026/main/common/pics/git.png?v=2)
 *Figure 1: Cloning the repository.*
 
 If cloning fails for any reason, download the repository as a ZIP from the GitHub page and extract it into that folder instead. Make sure you actually extract it rather than browsing inside the ZIP viewer, or the build will fail with missing-file errors.
@@ -66,7 +66,7 @@ If cloning fails for any reason, download the repository as a ZIP from the GitHu
 ```
 GraphicsLab2026/
 ├── CMakeLists.txt      <- top-level build script (you edit this today)
-├── external/           <- Eigen, GLFW, GLEW, OpenCV (already provided)
+├── external/           <- Eigen, GLFW, GLEW, OpenCV (will be uploaded later)
 ├── common/             <- shared helper code and images
 └── hello/
     ├── CMakeLists.txt  <- build script for this exercise
@@ -89,7 +89,7 @@ cmake_minimum_required(VERSION 3.10)
 project(GraphicsLab2026)
 
 # C++ standard
-set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 14)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
 
 # Pull in the first exercise
