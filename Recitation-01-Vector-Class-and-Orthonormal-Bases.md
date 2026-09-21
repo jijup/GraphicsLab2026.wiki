@@ -345,7 +345,7 @@ Your program should produce this:
 
 ## 9. Submission
 
-Submit through the **Recitation 1** assignment in MS Teams by **Sunday 28 September, 11:59pm**.
+Submit through the **Recitation 1** assignment in MS Teams by **Monnday 28 September, 11:59pm**.
 
 Upload a single zip named `lastname_rec1.zip` containing two folders:
 
