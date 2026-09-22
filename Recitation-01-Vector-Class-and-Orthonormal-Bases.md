@@ -231,7 +231,7 @@ Twelve functions in `vector.cpp`. Every one is already declared in `vector.h`, s
 | `operator+` | Add two vectors | Build and return a new `Vector` from the summed components. Do not modify this vector. |
 | `operator-` (binary) | Subtract `v` from this | Same shape as `+`. Mind the order: `a - b` means this minus `v`. |
 | `operator*(float)` | Scale by a number | Multiply each component by `s`. |
-| `operator/(float)` | Divide by a number | Multiply by `1.0f / s`. Guard against `s` being zero. |
+| `operator/(float)` | Divide by a number | Multiply by `1.0f / s`. |
 | `VectorNorm()` | Length of the vector | `sqrt` of the sum of the squared components. `<cmath>` is already included. |
 | `Normalize()` | Make this vector unit length | Get the norm, then divide each component by it. **Check the norm is not zero first**, or you get NaN. Modifies in place, returns nothing. |
 | `operator*(const Vector&)` | Dot product | Sum of the three component-wise products. Returns a `float`, not a `Vector`. |
