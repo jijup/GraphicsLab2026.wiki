@@ -125,7 +125,7 @@ The two guard lines at the top and bottom of the header:
 #endif
 ```
 
-are an **include guard**. If two different files both include `vector.h`, without this the class would be declared twice and the compiler would object. The guard makes the second include do nothing.
+are an **include guard**. If vector.h ends up included twice in the same file, for example once directly and once through another header like ray.h, the class would be declared twice and the compiler would report a redefinition error. The guard makes every include after the first do nothing.
 
 ### 4.2 Reading the class
 
