@@ -110,7 +110,7 @@ These are the objects shown in Figure 1.
 * **The light** is a point light at `lightSource`.
 
 **Build and run the starter code before you change anything** (see Section 2). You should get a plain white image. Every ray currently points straight ahead, level with the floor, so every ray misses everything and gets the background. That is expected.
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/rt1.png "Figure 3: Initial image.")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/rt_1.png "Figure 3: Initial image.")
 
 ### 3.2 Colours are BGR, not RGB
 
@@ -136,7 +136,7 @@ The ray starts at the camera (`Origin`) and its direction is `pixelPos - Origin`
 
 When this step works, you should see the white background at the top and a dark floor at the bottom. Rays pointing down hit the floor. Rays pointing level or up never do, so they get the background. The floor is dark because `blinnPhong()` only returns ambient light for now.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/rt2.png "Figure 3: After Step 1.")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/rt_2.png "Figure 3: After Step 1.")
 
 ---
 
@@ -191,7 +191,7 @@ Note that `k_s` is grey, not gold, so the highlight takes the colour of the ligh
  
 You should now get the image below: a lit golden sphere on a teal floor. You wrote one shading function and it lights the whole scene. Try a few values of `p` (16, 64, 256) and see how the size of the highlight changes.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/rt3.png "Figure 4: After Step 3.")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/rt_4.png "Figure 4: After Step 3.")
 
 ---
 
