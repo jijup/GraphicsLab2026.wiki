@@ -4,7 +4,7 @@
 
 In this recitation, you will write your first ray tracer and use it to render an image of the scene below: a camera, a point light, a golden sphere, and a shiny floor.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/raytrace_scene.png "Figure 1: The scene in world coordinates.")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/raytrace_scene.png "Figure 1: The scene in world coordinates (AI Generated).")
 
 To do this, you will:
 
