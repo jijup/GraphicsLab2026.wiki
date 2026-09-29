@@ -249,7 +249,7 @@ Try each change below, look at the image, and answer in one or two sentences in 
 2. With the original settings, why is the reflection of the sphere darker than the sphere itself? *(use your `final.png`)*
 3. Raise the sphere off the floor: `SpherePos = Vec3(0.0f, 0.5f, -3.5f)`. The reflection moves away from the sphere, leaving a gap. Where is the "reflected sphere" in world coordinates, and why does the gap appear? *(save as `raised.png`)*
 4. Set `maxDepth = 0`. The reflection disappears and the floor gets darker. Why? Why is the sphere itself unchanged? *(save as `depth0.png`)*
-5. Move the light behind the sphere: `lightSource(0.0f, 2.0f, -8.0f)`. The side of the sphere facing you goes dark, but the floor just in front of the sphere stays brightly lit. Explain both. In a real scene, what would you see on that part (the floor just in front of the sphere) of the floor, and what would the ray tracer need to produce it? *(save as `behind.png`)*
+5. Move the light behind the sphere: `lightSource(0.0f, 2.0f, -8.0f)`. The side of the sphere facing you goes dark, but the floor just in front of the sphere stays brightly lit. Explain both. In a real scene, what would you see on that part (the floor between camera and the sphere) of the floor, and what would the ray tracer need to produce it? *(save as `behind.png`)*
 ---
  
 ## 10. Submission
