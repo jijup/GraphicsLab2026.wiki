@@ -11,7 +11,7 @@
 In this assignment you extend the ray tracer from the recursive ray tracing recitation into a renderer capable of producing visually compelling images, using the Cornell Box as a reference scene. You will:
 
 1. Complete a **core** set of features that everyone implements.
-2. Choose extra features from a ** a set of features**.
+2. Choose extra features from a **a set of features**.
 3. Design and render an original **art scene** [optional; completing this part will earn bonus points].
 
 The goal is correct light transport first, and good-looking images second. A beautiful image built on wrong physics will lose marks. A correct but plain image will not get full marks for the art scene.
@@ -91,7 +91,7 @@ The walls are Lambertian (no specular term). The glass has no diffuse color: its
 
 #### What to check
 
-When your render is correct you should see: the red and green walls reflected in the mirror sphere, a flipped and magnified view of the room through the glass sphere, a brighter reflective rim near the edges of the glass sphere (Fresnel), and hard shadows from both spheres on the floor.
+When your render is correct you should see: the red and green walls reflected in the mirror sphere, a flipped and magnified view of the room through the glass sphere, a brighter reflective rim near the edges of the glass sphere (Fresnel), and hard shadows from both spheres on the floor (see Fig. 1).
 
 ### C2. Recursive reflection and refraction
 
@@ -204,8 +204,6 @@ where h_w is the half-width. The pixel at row i, column j is then
 with `x = (j + 0.5) / width` and `y = 1 - (i + 0.5) / height` (row 0 is the top). Replace the 0.5 with your jittered offsets from C6.
 
 *Test render:* two images. First, check your camera with eye = (0, 1, 3.8), lookAt = (0, 1, 0), up = (0, 1, 0), θ = 40°. It must match your C1 render. Second, render the Cornell box from a new viewpoint of your choice, and state the eye, look-at point and field of view in your report. This camera is also the easiest way to frame your art scene.
-
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_lookat.png "Look-at camera, new viewpoint")
 
 ### F3. Checkerboard floor (5 marks)
 
