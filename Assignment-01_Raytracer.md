@@ -205,7 +205,7 @@ with `x = (j + 0.5) / width` and `y = 1 - (i + 0.5) / height` (row 0 is the top)
 
 *Test render:* two images. First, check your camera with eye = (0, 1, 3.8), lookAt = (0, 1, 0), up = (0, 1, 0), θ = 40°. It must match your C1 render. Second, render the Cornell box from a new viewpoint of your choice, and state the eye, look-at point and field of view in your report. This camera is also the easiest way to frame your art scene.
 
-![Look-at camera, new viewpoint](common/pics/feature_lookat.png)
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_lookat.png "Look-at camera, new viewpoint")
 
 ### F3. Checkerboard floor (5 marks)
 
@@ -213,7 +213,7 @@ Give the floor a procedural checkerboard texture. Compute the colour from the 3D
 
 *Test render:* the Cornell box with a checkerboard floor, so the pattern also shows in the mirror and through the glass sphere.
 
-![Checkerboard floor](common/pics/feature_checkerboard.png)
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_checkerboard.png "Checkerboard floor")
 
 ### F4. Glossy reflection (10 marks)
 
@@ -231,7 +231,7 @@ With `a = 0` you get the ordinary mirror back. Larger `a` gives blurrier reflect
 
 *Test render:* replace the two C1 spheres with three spheres of radius 0.28 in a row at (-0.6, 0.28, -0.1), (0, 0.28, -0.1) and (0.6, 0.28, -0.1). Use the mirror material from C1 with roughness 0.05, 0.2 and 0.5 from left to right. The difference is easier to see if you also turn on the checkerboard floor (F3).
 
-![Glossy reflection with increasing roughness](common/pics/feature_glossy.png)
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_glossy.png "Glossy reflection with increasing roughness")
 
 ### F5. Colored glass with Beer-Lambert absorption (5 marks)
 
@@ -258,7 +258,7 @@ Shadows stay as in the core: the glass still casts an opaque shadow.
 
 *Test render:* the C1 Cornell box with σ added to the glass sphere, next to your C1 render. The sphere should turn amber, deeper in colour near the centre, where light passes through the most glass, and lighter towards the rim.
 
-![Beer-Lambert absorption in the glass sphere](common/pics/feature_beer_lambert.png)
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_beer_lambert.png "Beer-Lambert absorption in the glass sphere")
 
 ### F6. Triangle meshes and a BVH (15 marks)
 
@@ -289,7 +289,7 @@ The provided `cornellbox/CMakeLists.txt` already defines `ASSETS_DIR` as the ful
 
 *Test render:* the Cornell box with the bunny in place of the spheres, 800 × 800, 4 × 4 samples, plus the timing table.
 
-![Stanford bunny rendered with a BVH](common/pics/feature_mesh.png)
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_mesh.png "Stanford bunny rendered with a BVH")
 
 ### F7. Thin-film interference (10 marks)
 
@@ -340,7 +340,7 @@ Expect subtle colours, strongest near the rim, where the angle is large. That is
 
 *Test render:* the Cornell box with the mirror sphere and the bubble, 800 × 800, 4 × 4 samples. Also include a close-up crop of the bubble in your report.
 
-![Soap bubble with thin-film interference](common/pics/feature_thin_film.png)
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_thin_film.png "Soap bubble with thin-film interference")
 
 ---
 
@@ -353,12 +353,13 @@ Save it as `art.png` and give it a title.
 If you need ideas, here are some themes. You are free to ignore them.
 
 - **Still life in glass:** bottles, lenses, and a prism on a wooden table.
-![Still life in glass](common/pics/art_still_life.png)
-- **Harbour at dusk:** a reflective water plane, boats built from primitives, a warm sky.
-![Harbour at dusk](common/pics/art_harbour.png)
-- **Desk toys:** a Newton's cradle, marbles, a glass paperweight.
-![Desk toys](common/pics/art_desk_toys.png)
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/art_still_life.png "Still life in glass")
 
+- **Harbour at dusk:** a reflective water plane, boats built from primitives, a warm sky.
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/art_harbour.png "Harbour at dusk")
+
+- **Desk toys:** a Newton's cradle, marbles, a glass paperweight.
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/art_desk_toys.png "Desk toys")
 
 
 **Provided meshes.** The `assets/art/` folder on Teams has simple meshes you can load with `ObjLoader.h`:
