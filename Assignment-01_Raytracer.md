@@ -383,7 +383,7 @@ The glass meshes are closed, with normals pointing out of the glass, so your C2 
 - *Glass needs something to refract:* glass against a black background looks black. A light backdrop behind glass objects shows off refraction much better.
 - *Render time:* test at a small size (for example 480 × 270, 1 sample) and only render the final image at full size.
 
-We will hold a class vote on the art scenes. The top three receive a small bonus (see marking). With your permission, selected images may be shown on the course or department webpage.
+We will hold a class vote on your best rendered images. The top two receive a small bonus (see marking). With your permission, selected images may be shown on the course or department webpage.
 
 ---
 
