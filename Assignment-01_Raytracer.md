@@ -163,7 +163,7 @@ Expect render time to go up several times, since every shading point now traces 
 
 *Test render:* the Cornell box with the area light, next to the point light version from C1.
 
-![Soft shadows from an area light](common/pics/feature_soft_shadows.png)
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_soft_shadows.png "Soft shadows from an area light")
 
 ### F2. Look-at camera with a field of view (5 marks)
 
