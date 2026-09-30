@@ -18,7 +18,7 @@ The goal is correct light transport first, and good-looking images second. A bea
 
 The assignment project is called `cornellbox`. I have provided some necessary helper code and input files in the directory `cornellbox`. You may use that code for your assigment or build using your recitation code from the `raytrace`. You may restructure the code as you see fit.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/cornell.png, "Cornell box with a mirror sphere and a glass sphere (core requirements)")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/cornell.png "Cornell box with a mirror sphere and a glass sphere (core requirements)")
 
 ---
 
