@@ -11,12 +11,10 @@ In this recitation you will:
 3. Reduce aliasing with **supersampling**: several rays per pixel, averaged. You will implement regular, random and jittered sampling (from our discussion) and compare them.
 4. Replace the point light with an **area light** and render **soft shadows**, using the same sampling code on the light.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling.png "Figure 1: Supersampling teaser.")
 
+The scene is a red triangle standing on a checkerboard floor, lit by a square light behind it. Every part of the scene shows a different sampling problem. The edges of the triangle show jaggies. The checkerboard shrinks toward the horizon until its squares are smaller than a pixel, which produces strange patterns. The shadow shows whether the light is sampled well. Figure 1 is what you will have at the end.
 
-The scene is a red triangle standing on a checkerboard floor, lit by a square light behind it. Every part of the scene shows a different sampling problem. The edges of the triangle show jaggies. The checkerboard shrinks toward the horizon until its squares are smaller than a pixel, which produces strange patterns. The shadow shows whether the light is sampled well. Figure 2 is what you will have at the end.
-
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_final.png "Figure 2: The final image: jittered supersampling with a soft shadow.")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_final.png "Figure 1: The final image: jittered supersampling with a soft shadow.")
 
 ---
 
@@ -63,9 +61,9 @@ The program opens a window showing the image and waits. Press any key in the ima
 
 ## 3. The starter code
 
-**Build and run the starter code before you change anything** (see Section 2). You should get Figure 3: a plain white floor, with no triangle, no checkerboard and no shadow. Those are your job.
+**Build and run the starter code before you change anything** (see Section 2). You should get Figure 2: a plain white floor, with no triangle, no checkerboard and no shadow. Those are your job.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_initial.png "Figure 3: The starter code output.")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_initial.png "Figure 2: The starter code output.")
 
 ### 3.1 The scene
 
@@ -135,9 +133,9 @@ Complete `intersectTriangle()` in `main.cpp`. It returns the distance `t` along 
    }
    ```
 
-Remove the `return -1;   // remove this line` placeholder. You should now see the red triangle on the plain floor, as in Figure 4. Look at it closely, or zoom in. The slanted edges of the triangle are staircases. This is aliasing.
+Remove the `return -1;   // remove this line` placeholder. You should now see the red triangle on the plain floor, as in Figure 3. Look at it closely, or zoom in. The slanted edges of the triangle are staircases. This is aliasing.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_step_1.png "Figure 4: After Step 1: the triangle, one ray per pixel.")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_step_1.png "Figure 3: After Step 1: the triangle, one ray per pixel.")
 
 ---
 
@@ -151,9 +149,9 @@ In `trace()`, the floor colour `k_d` is always `floorColor1`. Replace that line 
 
 Use `floor()`, not a plain `(int)` cast. A cast rounds toward zero, so -0.3 and 0.3 both become square 0, and the squares next to x = 0 and z = 0 come out twice as wide.
 
-You should now get Figure 5. Look near the horizon. The squares get smaller with distance until they are smaller than a pixel. Each pixel centre then lands on a light or dark square more or less by chance, and the far floor turns into noise and strange patterns. This is aliasing too, and it is much harder to fix than the jagged edges.
+You should now get Figure 4. Look near the horizon. The squares get smaller with distance until they are smaller than a pixel. Each pixel centre then lands on a light or dark square more or less by chance, and the far floor turns into noise and strange patterns. This is aliasing too, and it is much harder to fix than the jagged edges.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_step_2.png "Figure 5: After Step 2: the checkerboard floor, one ray per pixel.")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_step_2.png "Figure 4: After Step 2: the checkerboard floor, one ray per pixel.")
 
 ---
 
@@ -167,7 +165,7 @@ The variants differ only in **where** inside the pixel the samples go. Split the
 * **Random:** each sample anywhere in the pixel, using random numbers from [0, 1). This breaks up regular patterns, but samples can clump together and leave parts of the pixel empty.
 * **Jittered (stratified):** one sample at a random position inside each sub-cell. This combines the two: samples are spread evenly, like regular sampling, but are not lined up, like random sampling.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/samplingpics.png "Figure 6: Regular, random and jittered sampling. (mage source: Marschner & Shirley)")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/samplingpics.png "Figure 5: Regular, random and jittered sampling. (Image source: Marschner & Shirley)")
 
 ### 6.1 Placing the samples
 
@@ -184,16 +182,16 @@ In `main()`, the nested loops over `dx` and `dy` are already there. Make two cha
 1. In the lines that compute `u` and `v`, replace `0.5f` with `sampleOffset(dx, h_samples)` and `sampleOffset(dy, v_samples)`.
 2. After the two sample loops, **average** `pixelColour`. It holds the sum of all the sample colours, so divide by the number of samples.
 
-Then set `h_samples` and `v_samples` to 4 at the top of the file. Try `samplingMode = 0`, then 1, then 2, and compare the three images (Figure 7). Leave it at 2 (jittered) when you move on.
+Then set `h_samples` and `v_samples` to 4 at the top of the file. Try `samplingMode = 0`, then 1, then 2, and compare the three images (Figure 6). Leave it at 2 (jittered) when you move on.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_step_3.png "Figure 7: One sample per pixel against regular, random and jittered supersampling with 16 samples (zoomed in).")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_step_3.png "Figure 6: One sample per pixel against regular, random and jittered supersampling with 16 samples (zoomed in).")
 
 ---
 
 ## 7. Step 4: Soft shadows  (25%)
 
-A point light is either visible from a point on the floor or not, so its shadows have perfectly sharp edges. Real lights have a size. A point on the floor can see all of the light (fully lit), none of it (the **umbra**, full shadow, see the Fig. 8 ), or part of it (the **penumbra**, partial shadow). The penumbra is what makes a shadow soft. See Section 13.4.2 of the textbook.
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/softshadows.png "Figure 8: A soft
+A point light is either visible from a point on the floor or not, so its shadows have perfectly sharp edges. Real lights have a size. A point on the floor can see all of the light (fully lit), none of it (the **umbra**, full shadow, see the Fig. 7 ), or part of it (the **penumbra**, partial shadow). The penumbra is what makes a shadow soft. See Section 13.4.2 of the textbook.
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/softshadows.png "Figure 7: A soft
 shadow has a gradual transition from the unshadowed to shadowed region. The transition zone is the “penumbra” denoted by p in the figure. (Image source: Marschner & Shirley)")
 
 To render it, we estimate **how much** of the light each point can see. We shoot shadow rays from the point to many sample points spread over the light, and count how many reach the light without hitting the triangle. This is the same sampling problem as Step 3, on the light instead of on the pixel, so it reuses `sampleOffset()`.
@@ -212,7 +210,7 @@ Complete `lightVisibility(point)`:
 4. **Blocked or not.** Call `intersectTriangle(point, ShadowDir)`. The shadow ray is blocked only if the triangle is hit **between** the point and the light, that is with `t` between 0 and 1. A miss (-1) or a hit beyond the light (t > 1) means the light is visible.
 5. **Return** the number of visible rays divided by the total number of shadow rays. This gives 1 for fully lit, 0 for the umbra, and values in between in the penumbra.
 
-Remove the `return 1.0f;   // remove this line` placeholder. You should now get Figure 2. The shadow is sharp where it touches the base of the triangle and becomes softer further away. Figure 8 compares a point light with two light sizes.
+Remove the `return 1.0f;   // remove this line` placeholder. You should now get Figure 1. The shadow is sharp where it touches the base of the triangle and becomes softer further away. Figure 8 compares a point light with two light sizes.
 
 ![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/sampling_step_4.png "Figure 8: A point light (hard shadow) against square lights of side 1.0 and 2.5.")
 
