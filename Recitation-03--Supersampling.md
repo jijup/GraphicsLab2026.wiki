@@ -51,7 +51,7 @@ git clone https://github.com/jijup/GraphicsLab2026.git
 
 1. Open the CMake GUI, point it at your `GraphicsLab2026` folder and its `build` folder as before, and click **Configure**, then **Generate**. This is what makes the new `supersampling` project appear.
 2. Click **Open Project** to open the solution in Visual Studio 2019.
-3. In the Solution Explorer, right-click `supersampling` and choose **Set as Startup Project**.
+3. In the Solution Explorer, right-click `sampling` and choose **Set as Startup Project**.
 4. **Switch the configuration from Debug to Release.** It is the dropdown in the toolbar that says `Debug`. This exercise shoots hundreds of rays per pixel, and the Debug build is about 50 times slower. In Release the program finishes in under a second. In Debug it can take a minute.
 5. Build and run with `Ctrl+F5`.
 
