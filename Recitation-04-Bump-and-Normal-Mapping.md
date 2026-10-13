@@ -264,7 +264,7 @@ Try each change below, look at the image, and answer in one or two sentences in 
 
 1. Set `bumpScale = -0.0025`. What happens to the pores, and why does a negative scale do that? *(save as `negative.png`)*
 2. Set `bumpScale = 0.02`. The pores now look very deep, but look at the outline of the orange. Why is it still a perfect circle? What would you have to change to make the outline bumpy too? *(save as `deep.png`)*
-3. Set `orangeMode = 2`. The image is almost identical to the bump mapped one. How many texture lookups does each mode (`orangeMode = 1` and `orangeMode = 2`) make per pixel to find the normal (count the calls to `lookup() in the `bumpHeight()` and `lookup()` and consider the number of `lookup()`s when you set the `textureFilter=1`)? Name one thing you can still change at run time with the bump map that you cannot change with the normal map. *(save as `normalmode.png`)*
+3. Set `orangeMode = 2`. The image is almost identical to the bump mapped one. How many texture lookups does each mode (`orangeMode = 1` and `orangeMode = 2`) make per pixel to find the normal (count the calls to `lookup()` in the `bumpHeight()` and `lookup()` and consider the number of `lookup()`s when you set the `textureFilter=1`)? Name one thing you can still change at run time with the bump map that you cannot change with the normal map. *(save as `normalmode.png`)*
 4. Set `textureFilter = 0`, `zoom = 10` and `viewCenter` to `Vec2(-0.32f, 0.06f)`. Compare it with Figure 9. What do you see, and why? Why is there almost no difference between the two filters at `zoom = 1`? *(save as `nearest.png`)*
 5. Set `bunnyAngle = 90`. The bunny turns, but its lighting is wrong. Why? How could you fix it without baking a new normal map? *(save as `turned.png`)*
 
