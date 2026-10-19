@@ -185,7 +185,7 @@ Vec3 Normal = transformVector(Minv[hitK].transpose(), objNormal);
 
 `Minv[hitK]` is already computed, so this costs one transpose. It is still a vector, so it still uses w = 0. You should now get Figure 6: the top of the disc is lit evenly, and the highlight on the egg sits where the light actually reflects.
 
-![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/transform_step_2.png "Figure 6: After Task 2: the three instances with the correct normals.")
+![alt text](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/transform_step2.png "Figure 6: After Task 2: the three instances with the correct normals.")
 
 ---
 
