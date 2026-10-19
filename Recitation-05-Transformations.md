@@ -1,4 +1,4 @@
-# Recitation 5: Transformations and Animation
+# Recitation 5: 3D Transformations
 
 ## Objectives
 
