@@ -169,7 +169,7 @@ Remove the `return -1;   // remove this line` placeholder and run the program. A
 
 ### 5.2 Task 2b: The normal
 
-For the unit sphere the normal at a point is simply the point itself. `trace()` already finds the hit point in object space (`objPoint`) and its normal (`objNormal`). The normal must then be brought back to world space.
+For the unit sphere the normal at a point is simply the point itself (the reason: c=(0,0,0), radius, r=1). `trace()` already finds the hit point in object space (`objPoint`) and its normal (`objNormal`). The normal must then be brought back to world space.
 
 A normal is a vector, so the obvious answer is `transformVector(M[hitK], objNormal)`, which is what the starter code does. This works for rotations and translations. It fails when the scale is not the same in every direction. Figure 5 shows why. Squashing the circle tilts its surface, but it tilts the normal the other way, so the result is no longer perpendicular to the surface.
 
