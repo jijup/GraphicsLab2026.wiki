@@ -418,7 +418,7 @@ lastname_rec6/
 ---
 
 ## Acknowledgements
-The material in this recitation follows our OpenGL discussions (Lectures 9.2 and 10.1) and the course textbook, *Fundamentals of Computer Graphics* by Steve Marschner and Peter Shirley:
+The material in this recitation follows our OpenGL discussions (Lectures 9.1 and 10.1) and the course textbook, *Fundamentals of Computer Graphics* by Steve Marschner and Peter Shirley:
 
 * Chapter 8: the graphics pipeline, and the interpolation of vertex attributes across a triangle with barycentric coordinates, used in Task 1.
 * Chapter 11: texture mapping and texture coordinates, used in Task 2.
