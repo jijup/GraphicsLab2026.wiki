@@ -254,7 +254,10 @@ These come from the reference solution. Yours does not need to match them: they 
 | ![Snow](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_snow.png) **Falling snow** | ![Grass](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_grass.png) **Grass tufts** |
 | ![Waves](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_waves.png) **Wave displacement** | ![Trees](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_trees.png) **L-system trees** |
 
-Animations: ![wave displacement](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_waves.gif), ![day and night](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_daynight.gif) and ![snow](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_snow.gif).
+Animations: 
+![wave displacement](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_waves.gif)
+![day and night](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_daynight.gif) 
+![snow](https://github.com/jijup/GraphicsLab2026/blob/main/common/pics/feature_snow.gif).
 
 ---
 
