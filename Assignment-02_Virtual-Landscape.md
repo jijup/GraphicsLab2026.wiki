@@ -271,7 +271,7 @@ Once your world is working, make it beautiful. Tune your noise parameters, textu
 
 *An example showcase screenshot at 1920 x 1080, from the reference solution: fog, clouds, wave displacement, L-system trees, grass and triplanar texturing.*
 
-The showcase can earn up to **5 bonus marks**, judged on visual quality and creativity. With your permission, the best showcases will be featured on the course wiki.
+Exceptional showcase can earn up to **5 bonus marks**, judged on visual quality and creativity. With your permission, the best showcases will be featured on the course wiki.
 
 This bonus counts toward the same 110 mark maximum as extra features.
 
