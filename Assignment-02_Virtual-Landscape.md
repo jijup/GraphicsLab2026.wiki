@@ -38,7 +38,7 @@ fBm(p) = sum over k = 0 .. K-1 of   w_k * perlin( L^k * p )
          with  w_k = L^(-k * H)
 ```
 
-Here `K` is the number of **octaves**, `L` is the **lacunarity** (how much the frequency grows per octave, usually 2), and `H` controls **roughness** (larger H means each octave contributes less, so the terrain is smoother). Read Musgrave's notes on fBm terrain ([link](https://www.classes.cs.uchicago.edu/archive/2015/fall/23700-1/final-project/MusgraveTerrain00.pdf)) before you start.
+Here `K` is the number of **octaves**, `L` is the **lacunarity** (how much the frequency grows per octave, usually 2), and `H` controls **roughness** (larger H means each octave contributes less, so the terrain is smoother). Read Musgrave's notes on fBm terrain (refer to Chapter 16, D. S. Ebert, F. K. Musgrave, D. Peachey, K. Perlin and S. Worley. 2003. Texturing and Modeling: A Procedural Approach (3rd ed.). Morgan Kaufmann) before you start.
 
 ---
 
