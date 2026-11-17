@@ -249,7 +249,7 @@ If you see squares or stripes instead of blobs, check the four corner offsets an
  
 ## 6. Task 3: fBm and displacement  (20%)
  
-Perlin noise has bumps of only one size, about one noise cell wide. Real terrain has big hills, smaller hills on them, and rocks on those. **Fractional Brownian motion** adds copies of the noise, each with more and smaller bumps. Each copy is called an **octave**. See the slides "fBm Revisited: Add Octaves" to "fBm in Code" in **Lecture 11.2**.
+Perlin noise has bumps of only one size, about one noise cell wide. Real terrain has big hills, smaller hills on them, and rocks on those. **Fractional Brownian motion** adds copies of the noise, each with more and smaller bumps. Each copy is called an **octave**. See the slides "fBm Revisited: Add Octaves" to "fBm in Code" in **Lecture 10.1**.
  
 ### 6.1 TODO Task 3a: fBm
  
