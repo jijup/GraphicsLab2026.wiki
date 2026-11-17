@@ -7,7 +7,7 @@ In Recitation 6 the vertex shader moved a few quads around. This week it builds 
 The ideas behind this recitation come from two lectures. Keep them open while you work:
  
 * **Lecture 9.2 (Perlin noise):** gradients on a lattice, the dot products, the fade curve and the blending.
-* **Lecture 11.2 (Fractals):** octaves, fractional Brownian motion (fBm), the parameters H and lacunarity, the grid mesh, and the ridged multifractal.
+* **Lecture 10.1 (Fractals):** octaves, fractional Brownian motion (fBm), the parameters H and lacunarity, the grid mesh, and the ridged multifractal.
 In this recitation you will:
  
 1. Build a **grid mesh**: two triangles for every cell of a flat grid.
@@ -472,7 +472,7 @@ lastname_rec7/
 The material in this recitation follows our lectures on noise and fractals:
  
 * Lecture 9.2 (Perlin noise): the lattice gradients, the dot products, the fade curve and the blending, used in Task 2.
-* Lecture 11.2 (Fractals): fBm, the parameters H and lacunarity, the grid mesh and the ridged multifractal, used in Tasks 1, 3 and 4.
+* Lecture 10.1 (Fractals): fBm, the parameters H and lacunarity, and the ridged multifractal, used in Tasks 1, 3 and 4.
 References:
  
 1. K. Perlin. 1985. An image synthesizer. *SIGGRAPH Computer Graphics* 19, 3, 287 to 296.
