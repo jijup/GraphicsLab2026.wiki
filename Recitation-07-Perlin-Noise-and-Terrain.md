@@ -306,7 +306,7 @@ Press **Down** until there is 1 octave, then **Up** one at a time, and watch the
  
 ## 7. Task 4: Ridged multifractal (advanced)  (15%)
  
-fBm looks the same everywhere: its valleys are as rough as its hills. Real mountains have **sharp crests** and **smooth valleys**. The ridged multifractal (Musgrave, *Texturing and Modeling*, chapter 16) gets both with two ideas. See the slides from "fBm Is the Same Everywhere" to "fBm vs Ridged" in **Lecture 11.2**.
+fBm looks the same everywhere: its valleys are as rough as its hills. Real mountains have **sharp crests** and **smooth valleys**. The ridged multifractal (Musgrave, *Texturing and Modeling*, chapter 16) gets both with two ideas. See the slides from "fBm Is the Same Everywhere" to "fBm vs Ridged" in **Lecture 10.1**.
  
 **Idea 1: crests from the zero lines.** Perlin noise crosses zero along curved lines. `|n|` turns every zero crossing into a sharp V. `1 - |n|` flips the V into a sharp peak, and squaring makes the peak sharper still (Figure 9).
  
